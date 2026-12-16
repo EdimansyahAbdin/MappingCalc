@@ -2,3 +2,4 @@
 ^MappingCalc\.Rproj$
 ^\.Rproj\.user$
 build
+^docs$
