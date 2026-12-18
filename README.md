@@ -34,6 +34,10 @@ The hosted Shiny application is freely accessible at:
 
 No installation required. Suitable for clinical and research use.
 
+The offline app is also available below. Click a Download MappingCalc offline button to download offline html app.
+
+**https://edimansyahabdin.github.io/MappingCalc/**
+
 ---
 
 ## Installation
